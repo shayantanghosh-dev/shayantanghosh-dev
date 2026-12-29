@@ -1,43 +1,173 @@
-# Shayantan Ghosh
+<h1 align="center">Shayantan Ghosh</h1>
 
-**Aspiring Software Engineer | Python, SQL & Java | Backend Development & GenAI**
+<p align="center">
+  <b>Aspiring Software Engineer · Python, SQL, Java · Backend Development &amp; GenAI</b><br/>
+  I build database-driven applications, reliable backend services and AI-assisted workflows that turn data into useful decisions.
+</p>
 
-Final-year B.Tech Electronics and Communication Engineering student at Narula Institute of Technology (2023–2027). I build backend services, database-driven applications and GenAI features, and am preparing for entry-level software engineering roles.
+<p align="center">
+  <a href="https://linkedin.com/in/shayantan-ghosh-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:shayantanghosh75@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://shayantan-ghosh-dev.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://leetcode.com/u/shayantan-ghosh-dev/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://www.hackerrank.com/profile/shayantanghosh75"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank"/></a>
+  <img src="https://img.shields.io/badge/Kolkata,_India-57606a?style=flat-square&logo=googlemaps&logoColor=white" alt="Kolkata, India"/>
+</p>
 
-[LinkedIn](https://linkedin.com/in/shayantan-ghosh-dev) · [Email](mailto:shayantanghosh75@gmail.com) · [LeetCode](https://leetcode.com/u/shayantan-ghosh-dev/) · [HackerRank](https://www.hackerrank.com/profile/shayantanghosh75)
+---
 
-## Featured projects
+### About
 
-| Project | What it does | Technologies |
-| --- | --- | --- |
-| **[DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI)** · [Live demo](https://datapilot-ai-e0k8.onrender.com/) | Business intelligence: dataset profiling, validated SQL analytics and PDF reporting, with Gemini-powered natural-language analysis in a configured owner workspace. | Python, FastAPI, PostgreSQL, DuckDB, LangGraph, Gemini |
-| **[ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ)** · [Live demo](https://resolveiq-wyg5.onrender.com/) | IT service desk: role-based access, ticket workflows, SLA tracking and audit history. | Java, Spring Boot, Spring Security, MySQL |
-| **[Stock Easy](https://github.com/shayantanghosh-dev/stock-easy)** · [Live demo](https://stock-easy-gamma.vercel.app/) | Multi-tenant pharmacy inventory and billing: FEFO allocation, GST billing, stock alerts and analytics. | TypeScript, Next.js, Express, Prisma, PostgreSQL |
+- **Final-year B.Tech student in Electronics and Communication Engineering** at Narula Institute of Technology (2023–2027), pursuing entry-level software engineering roles.
+- **Backend and database engineering:** modular REST APIs, relational data modeling, validation, authentication, authorization and automated testing.
+- **Applied GenAI:** [DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI) converts natural-language questions into independently validated SQL, executes DuckDB queries and produces result-grounded explanations and PDF reports.
+- **Full-stack product engineering:** [Stock Easy](https://github.com/shayantanghosh-dev/stock-easy) implements tenant-scoped pharmacy operations, and [ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ) models stateful support requests and SLAs.
+- **Software development internship at XShare:** multi-source Python ingestion, six-hour refresh scheduling, Supabase URL deduplication and a React opportunity dashboard.
+- **110+ LeetCode problems solved** (latest résumé); strengthening data structures, algorithms, OOP and database fundamentals through consistent practice.
 
-**Try the demos:** Use the sample workspace button on each sign-in page; no shared passwords, private data or KYC documents are needed. Stock Easy's sample pharmacy is read-only, including cart estimates. These are portfolio demonstrations on free hosting: first requests may take a moment and demo data may reset.
+### Experience
 
-## Experience
+| Role | Where | When |
+|---|---|---|
+| Software Development Intern — Python/Playwright ingestion across hackathons, internships and scholarships; scheduled six-hour refreshes; Supabase synchronization and searchable React dashboard | XShare · [Ingestion service](https://github.com/shayantanghosh-dev/xshare-scraper) · [Dashboard](https://github.com/shayantanghosh-dev/XShare-Dashboard) | Jan – Apr 2026 |
 
-Software Development Intern at XShare (Jan–Apr 2026). Built a Python/Playwright scraping pipeline, scheduled refreshes, deduplicated records in Supabase, and developed a searchable React dashboard.
+### Featured projects
 
-- [Scraper repository](https://github.com/shayantanghosh-dev/xshare-scraper)
-- [Dashboard repository](https://github.com/shayantanghosh-dev/XShare-Dashboard)
+| Project | Engineering focus | Explore |
+|---|---|---|
+| **[DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI)** | Agentic BI; FastAPI, Pandas, SQLAlchemy, DuckDB, LangGraph and Gemini. Validated SQL, dataset profiling and reports. | [Live demo](https://datapilot-ai-e0k8.onrender.com/) |
+| **[ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ)** | IT service desk: Java, Spring Boot, Spring Security, JDBC/MySQL. Role-based ticket lifecycle, SLA tracking and audit history. | [Live demo](https://resolveiq-wyg5.onrender.com/) |
+| **[Stock Easy](https://github.com/shayantanghosh-dev/stock-easy)** | Multi-tenant pharmacy SaaS: Next.js, Express, Prisma, PostgreSQL. FEFO allocation, GST billing, stock alerts and analytics. | [Live demo](https://stock-easy-gamma.vercel.app/) |
 
-## Technical skills
+<p align="center"><sub>Try the sample workspace on each sign-in page. Stock Easy is read-only; public DataPilot analytics use real deterministic calculations while Gemini is enabled in the configured owner workspace. Free-hosted, synthetic portfolio demos may reset.</sub></p>
 
-- **Languages:** Python, SQL, Java, JavaScript, TypeScript, C, C++
-- **Backend:** FastAPI, SQLAlchemy, Pydantic, Express, Spring Boot, REST APIs, JWT
-- **Databases:** PostgreSQL, MySQL, DuckDB, MongoDB, Supabase
-- **GenAI and data:** Gemini API, LangChain, LangGraph, Pandas, NumPy, Playwright, Power BI
-- **Frontend and tools:** React, Next.js, Tailwind CSS, Git, GitHub Actions, pytest
+<details>
+<summary><b>Additional projects and case studies</b></summary>
 
-## Currently learning
+| Project | Focus |
+|---|---|
+| [DevBlog](https://github.com/shayantanghosh-dev/blog-app) · [Live demo](https://devblog-z04s.onrender.com/) | Express/EJS blogging, authenticated author workflows and disposable guest isolation |
+| [StartupMinds](https://github.com/shayantanghosh-dev/startup-minds) · [Live interface](https://startup-minds.vercel.app/) | Multi-role startup fundraising workflow prototype |
+| [XShare Dashboard](https://github.com/shayantanghosh-dev/XShare-Dashboard) · [Live interface](https://xshare-dashboard.vercel.app/) | Career opportunity search, analytics and resume toolkit |
+| [Spotify user behavior analysis](https://github.com/shayantanghosh-dev/spotify-data-analysis) | Spreadsheet BI dashboard on a synthetic 5,000-row dataset |
+| [Python practice](https://github.com/shayantanghosh-dev/Python-Programming) | Programming fundamentals and consistent practice |
 
-Strengthening data structures and algorithms, object-oriented programming, DBMS and software engineering fundamentals through regular coding practice.
+</details>
 
-## Additional projects
+### Tech stack
 
-- [StartupMinds](https://github.com/shayantanghosh-dev/startup-minds) · [Live site](https://startup-minds.vercel.app/)
-- [DevBlog](https://github.com/shayantanghosh-dev/blog-app) · [Live demo](https://devblog-z04s.onrender.com/)
+**Languages:**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-*Consistency over motivation. Fundamentals over shortcuts. Growth over comfort.*
+**Backend:**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-475569?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**Databases:**<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+**GenAI and data:**<br/>
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+**Frontend:**<br/>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+
+**Cloud and tools:**<br/>
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+
+**Core CS:**<br/>
+![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-475569?style=flat-square) ![OOP](https://img.shields.io/badge/OOP-475569?style=flat-square) ![DBMS](https://img.shields.io/badge/DBMS-475569?style=flat-square)
+
+### GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"/>
+    <img src="assets/overview-light.svg" alt="Public GitHub statistics" width="49%"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"/>
+    <img src="assets/languages-light.svg" alt="Primary languages by public original repository" width="49%"/>
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/>
+    <img src="assets/activity-light.svg" alt="Contribution activity in the last 12 months" width="100%"/>
+  </picture>
+</p>
+
+<sub>Cards use actual GitHub repository and contribution data. Languages reflect repository primary languages, not proficiency. The initial snapshot was verified on 29 December 2026.</sub>
+
+### Achievements
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>110+ LeetCode problems solved</b><br/><sub>Consistent DSA practice, based on my latest résumé.</sub></td>
+    <td width="50%" valign="top"><b>Three live flagship projects</b><br/><sub>DataPilot AI, ResolveIQ and Stock Easy with documented architecture and hosted demos.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Python &amp; SQL skills certificates</b><br/><sub>HackerRank skills assessments, March 2026.</sub></td>
+    <td width="50%" valign="top"><b>XShare software development internship</b><br/><sub>Python ingestion, scheduled refreshes, deduplication and React dashboard development.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Two job simulations</b><br/><sub>Tata GenAI Powered Data Analytics and Datacom Introduction to Cloud, via Forage.</sub></td>
+    <td width="50%" valign="top"><b>62-hour full-stack web development bootcamp</b><br/><sub>Udemy certificate of course completion, January 2026.</sub></td>
+  </tr>
+</table>
+
+### Certificates
+
+Skills assessments, course completions and virtual job simulations.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/certificates/hackerrank-python.jpg"><img src="assets/certificates/hackerrank-python.jpg" alt="Python (Basic) certificate" height="130"/></a><br/>
+      <b>Python (Basic)</b><br/><sub>HackerRank · 3 March 2026</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/certificates/hackerrank-sql.jpg"><img src="assets/certificates/hackerrank-sql.jpg" alt="SQL (Basic) certificate" height="130"/></a><br/>
+      <b>SQL (Basic)</b><br/><sub>HackerRank · 4 March 2026</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/certificates/intro-genai.jpg"><img src="assets/certificates/intro-genai.jpg" alt="Introduction to Generative AI certificate" height="130"/></a><br/>
+      <b>Introduction to Generative AI</b><br/><sub>Simplilearn SkillUp · 5 January 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/certificates/full-stack-web.jpg"><img src="assets/certificates/full-stack-web.jpg" alt="Full-Stack Web Development Bootcamp certificate" height="130"/></a><br/>
+      <b>Full-Stack Web Development Bootcamp</b><br/><sub>Udemy · 5 January 2026 · 62 hours</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/certificates/tata-genai.jpg"><img src="assets/certificates/tata-genai.jpg" alt="GenAI Powered Data Analytics certificate" height="130"/></a><br/>
+      <b>GenAI Powered Data Analytics</b><br/><sub>Tata / Forage job simulation · 12 December 2026</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="assets/certificates/datacom-cloud.jpg"><img src="assets/certificates/datacom-cloud.jpg" alt="Introduction to Cloud certificate" height="130"/></a><br/>
+      <b>Introduction to Cloud</b><br/><sub>Datacom / Forage job simulation · 12 December 2026</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Forage certificate previews omit verification-code footers. Job simulations are training experiences, not employment. The introduction to GenAI credential is a course completion, not a Google Cloud professional certification.</sub>
+
+### Education
+
+| Degree / qualification | Institution | Result |
+|---|---|---|
+| B.Tech, Electronics and Communication Engineering | Narula Institute of Technology, 2023–2027 | 7.01 / 10 CGPA |
+| Class XII (ISC) | Douglas Memorial Higher Secondary School, 2023 | 78% |
+| Class X (ICSE) | Douglas Memorial Higher Secondary School, 2021 | 84.67% |
+
+<details>
+<summary><b>Currently strengthening my engineering fundamentals</b></summary>
+
+Data structures and algorithms, object-oriented design, DBMS, system design and software engineering fundamentals. I learn by pairing theory and hands-on problem solving with implementation, tests and documentation.
+
+</details>
+
+<sub>Languages: English, Hindi and Bengali.</sub>
+
+<p align="center"><sub>Building fundamentals, shipping useful software, and learning from every iteration.</sub></p>
