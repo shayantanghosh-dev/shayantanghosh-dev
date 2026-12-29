@@ -10,9 +10,11 @@ Final-year B.Tech Electronics and Communication Engineering student at Narula In
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
-| [DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI) | Conversational business intelligence: natural-language questions to validated SQL, dataset profiling and reporting. | Python, FastAPI, PostgreSQL, DuckDB, LangGraph, Gemini |
-| [StockEasy](https://github.com/shayantanghosh-dev/stock-easy) · [Live demo](https://stock-easy-gamma.vercel.app/) | Multi-tenant pharmacy inventory and billing SaaS with FEFO allocation, GST billing, role-based access and analytics. | TypeScript, Next.js, Express, Prisma, PostgreSQL |
-| [ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ) | IT service desk with role-based ticket management, SLA tracking and status history. | Java, Spring Boot, Spring Security, MySQL |
+| **[DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI)** · [Live demo](https://datapilot-ai-e0k8.onrender.com/) | Business intelligence: dataset profiling, validated SQL analytics and PDF reporting, with Gemini-powered natural-language analysis in a configured owner workspace. | Python, FastAPI, PostgreSQL, DuckDB, LangGraph, Gemini |
+| **[ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ)** · [Live demo](https://resolveiq-wyg5.onrender.com/) | IT service desk: role-based access, ticket workflows, SLA tracking and audit history. | Java, Spring Boot, Spring Security, MySQL |
+| **[Stock Easy](https://github.com/shayantanghosh-dev/stock-easy)** · [Live demo](https://stock-easy-gamma.vercel.app/) | Multi-tenant pharmacy inventory and billing: FEFO allocation, GST billing, stock alerts and analytics. | TypeScript, Next.js, Express, Prisma, PostgreSQL |
+
+**Try the demos:** Use the sample workspace button on each sign-in page; no shared passwords, private data or KYC documents are needed. Stock Easy's sample pharmacy is read-only, including cart estimates. These are portfolio demonstrations on free hosting: first requests may take a moment and demo data may reset.
 
 ## Experience
 
@@ -33,6 +35,9 @@ Software Development Intern at XShare (Jan–Apr 2026). Built a Python/Playwrigh
 
 Strengthening data structures and algorithms, object-oriented programming, DBMS and software engineering fundamentals through regular coding practice.
 
-Additional project: [StartupMinds](https://github.com/shayantanghosh-dev/startup-minds) · [Live site](https://startup-minds.vercel.app/)
+## Additional projects
+
+- [StartupMinds](https://github.com/shayantanghosh-dev/startup-minds) · [Live site](https://startup-minds.vercel.app/)
+- [DevBlog](https://github.com/shayantanghosh-dev/blog-app) · [Live demo](https://devblog-z04s.onrender.com/)
 
 *Consistency over motivation. Fundamentals over shortcuts. Growth over comfort.*
