@@ -98,7 +98,7 @@ def activity(data,t):
         if not day["contributionCount"]:break
         current+=1
     total=sum(d["contributionCount"] for d in days);active=sum(d["contributionCount"]>0 for d in days)
-    inner+=label(24,182,f"{total:,} contributions  ·  {active} active days  ·  current streak {current} days  ·  longest streak {longest} days",t,size=13,color=t[3])
+    inner+=label(24,182,f"{total:,} contributions  ·  {active} active days  ·  current streak {current} {'day' if current == 1 else 'days'}  ·  longest streak {longest} {'day' if longest == 1 else 'days'}",t,size=13,color=t[3])
     width=max(840,24+((date.fromisoformat(days[-1]["date"])-start).days//7+1)*15+21)
     return card(width,202,"Contribution activity, last 12 months",inner,t)
 

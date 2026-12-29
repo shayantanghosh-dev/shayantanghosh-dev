@@ -97,7 +97,7 @@
   </picture>
 </p>
 
-<sub>Cards use actual GitHub repository and contribution data. Languages reflect repository primary languages, not proficiency. The initial snapshot was verified on 29 December 2026.</sub>
+<sub>Cards use actual GitHub repository and contribution data. Languages reflect repository primary languages, not proficiency. A GitHub Actions workflow refreshes the cards daily; the initial snapshot was verified on 29 December 2026.</sub>
 
 ### Achievements
 
