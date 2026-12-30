@@ -37,8 +37,9 @@
 | **[DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI)** | Agentic BI; FastAPI, Pandas, SQLAlchemy, DuckDB, LangGraph and Gemini. Validated SQL, dataset profiling and reports. | [Live demo](https://datapilot-ai-topaz.vercel.app/) |
 | **[ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ)** | IT service desk: Java, Spring Boot, Spring Security, JDBC/MySQL. Role-based ticket lifecycle, SLA tracking and audit history. | [Live demo](https://resolveiq-sand.vercel.app/) |
 | **[Stock Easy](https://github.com/shayantanghosh-dev/stock-easy)** | Multi-tenant pharmacy SaaS: Next.js, Express, Prisma, PostgreSQL. FEFO allocation, GST billing, stock alerts and analytics. | [Live demo](https://stock-easy-gamma.vercel.app/) |
+| **[XShare](https://github.com/shayantanghosh-dev/XShare-Dashboard)** | Career opportunity intelligence: Python/Playwright ingestion, scheduled synchronization, URL deduplication, Supabase, React analytics, resume tooling and ATS scoring. | [Live demo](https://xshare-dashboard.vercel.app/) · [Scraper](https://github.com/shayantanghosh-dev/xshare-scraper) |
 
-<p align="center"><sub>Try the sample workspace on each sign-in page. Stock Easy is read-only; public DataPilot analytics use real deterministic calculations while Gemini is enabled in the configured owner workspace. Free-hosted, synthetic portfolio demos may reset.</sub></p>
+<p align="center"><sub>Try the sample workspace on each sign-in page. Stock Easy is read-only; public DataPilot analytics use real deterministic calculations while Gemini is enabled in the configured owner workspace. XShare includes a credential-free, session-only workspace and reproducible offline ingestion report. Free-hosted, synthetic portfolio demos may reset.</sub></p>
 
 <details>
 <summary><b>Additional projects and case studies</b></summary>
@@ -47,7 +48,6 @@
 |---|---|
 | [DevBlog](https://github.com/shayantanghosh-dev/blog-app) · [Live demo](https://devblog-z04s.onrender.com/) | Express/EJS blogging, authenticated author workflows and disposable guest isolation |
 | [StartupMinds](https://github.com/shayantanghosh-dev/startup-minds) · [Live interface](https://startup-minds.vercel.app/) | Multi-role startup fundraising workflow prototype |
-| [XShare Dashboard](https://github.com/shayantanghosh-dev/XShare-Dashboard) · [Live interface](https://xshare-dashboard.vercel.app/) | Career opportunity search, analytics and resume toolkit |
 | [Spotify user behavior analysis](https://github.com/shayantanghosh-dev/spotify-data-analysis) | Spreadsheet BI dashboard on a synthetic 5,000-row dataset |
 | [Python practice](https://github.com/shayantanghosh-dev/Python-Programming) | Programming fundamentals and consistent practice |
 
