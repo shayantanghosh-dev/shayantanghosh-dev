@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/shayantan-ghosh-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:shayantanghosh75@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://shayantan-ghosh-dev.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio"/></a>
   <a href="https://leetcode.com/u/shayantan-ghosh-dev/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="https://www.hackerrank.com/profile/shayantanghosh75"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank"/></a>
@@ -35,8 +34,8 @@
 
 | Project | Engineering focus | Explore |
 |---|---|---|
-| **[DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI)** | Agentic BI; FastAPI, Pandas, SQLAlchemy, DuckDB, LangGraph and Gemini. Validated SQL, dataset profiling and reports. | [Live demo](https://datapilot-ai-e0k8.onrender.com/) |
-| **[ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ)** | IT service desk: Java, Spring Boot, Spring Security, JDBC/MySQL. Role-based ticket lifecycle, SLA tracking and audit history. | [Live demo](https://resolveiq-wyg5.onrender.com/) |
+| **[DataPilot AI](https://github.com/shayantanghosh-dev/DataPilotAI)** | Agentic BI; FastAPI, Pandas, SQLAlchemy, DuckDB, LangGraph and Gemini. Validated SQL, dataset profiling and reports. | [Live demo](https://datapilot-ai-topaz.vercel.app/) |
+| **[ResolveIQ](https://github.com/shayantanghosh-dev/ResolveIQ)** | IT service desk: Java, Spring Boot, Spring Security, JDBC/MySQL. Role-based ticket lifecycle, SLA tracking and audit history. | [Live demo](https://resolveiq-sand.vercel.app/) |
 | **[Stock Easy](https://github.com/shayantanghosh-dev/stock-easy)** | Multi-tenant pharmacy SaaS: Next.js, Express, Prisma, PostgreSQL. FEFO allocation, GST billing, stock alerts and analytics. | [Live demo](https://stock-easy-gamma.vercel.app/) |
 
 <p align="center"><sub>Try the sample workspace on each sign-in page. Stock Easy is read-only; public DataPilot analytics use real deterministic calculations while Gemini is enabled in the configured owner workspace. Free-hosted, synthetic portfolio demos may reset.</sub></p>
