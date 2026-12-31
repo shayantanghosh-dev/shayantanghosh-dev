@@ -48,8 +48,11 @@
 |---|---|
 | [DevBlog](https://github.com/shayantanghosh-dev/blog-app) · [Live demo](https://devblog-z04s.onrender.com/) | Express/EJS blogging, authenticated author workflows and disposable guest isolation |
 | [StartupMinds](https://github.com/shayantanghosh-dev/startup-minds) · [Live interface](https://startup-minds.vercel.app/) | Multi-role startup fundraising workflow prototype |
-| [Spotify user behavior analysis](https://github.com/shayantanghosh-dev/spotify-data-analysis) | Spreadsheet BI dashboard on a synthetic 5,000-row dataset |
-| [Python practice](https://github.com/shayantanghosh-dev/Python-Programming) | Programming fundamentals and consistent practice |
+| [Streaming behavior analytics](https://github.com/shayantanghosh-dev/spotify-data-analysis) · [Live dashboard](https://streaming-behavior-analytics.vercel.app/) | Reproducible client-side analytics on 4,999 synthetic user records; filters, metrics and automated data validation |
+| [Python practice](https://github.com/shayantanghosh-dev/Python-Programming) | Indexed 90-day Python DSA learning archive |
+| [Frontend exercises](https://github.com/shayantanghosh-dev/Projects) | Static HTML/CSS/JavaScript coursework and practice |
+| [Software planning template](https://github.com/shayantanghosh-dev/VibeCoding) | Product and engineering documentation template |
+| [Forage cloud simulation](https://github.com/shayantanghosh-dev/forage-cloud-computing) | Git and GitHub Actions workflow automation exercise |
 
 </details>
 
